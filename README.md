@@ -1,7 +1,7 @@
 ## Hi, I'm Ryan! 👋
 
 **Systems Administrator & IT Support** based in Rutherford, NJ.
-12+ years keeping infrastructure running at managed service providers — from a 24/7 support desk for financial firms to Technical Account Manager for 100+ client accounts across healthcare, finance, construction, and legal.
+12+ years keeping infrastructure running at managed service providers — from a 24/7 support desk for financial firms to technical account manager for 15 client accounts.
 
 🔧 Windows Server · Active Directory · Group Policy · Microsoft 365 · Intune · Google Workspace
 
